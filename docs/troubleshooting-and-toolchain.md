@@ -63,7 +63,7 @@ chmod +x src/Calculator
 
 ## 4. Uso con Dev Containers (Docker)
 
-Si no deseas instalar herramientas de compilación de 32 bits directamente en tu máquina host, puedes usar la configuración incluida en [.devcontainer/devcontainer.json](file:///home/jr_g/Develop/Assembler-Calculator/.devcontainer/devcontainer.json):
+Si no deseas instalar herramientas de compilación de 32 bits directamente en tu máquina host, puedes usar la configuración incluida en [.devcontainer/devcontainer.json](../.devcontainer/devcontainer.json):
 
 1. Abre el repositorio en **Visual Studio Code** o cualquier editor compatible con Dev Containers.
 2. Asegúrate de tener instalada la extensión **Remote - Containers** (o Dev Containers).
