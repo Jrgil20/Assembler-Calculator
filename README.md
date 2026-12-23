@@ -11,7 +11,7 @@
 
 ## 📌 Estado Técnico del Proyecto
 
-Originalmente concebido para resolver operaciones aritméticas básicas, el código actual en [src/Calculator.asm](file:///home/jr_g/Develop/Assembler-Calculator/src/Calculator.asm) funciona como una **prueba de concepto (PoC) de lectura de memoria y análisis elemental de caracteres en buffer**:
+Originalmente concebido para resolver operaciones aritméticas básicas, el código actual en [src/Calculator.asm](src/Calculator.asm) funciona como una **prueba de concepto (PoC) de lectura de memoria y análisis elemental de caracteres en buffer**:
 
 - ✅ **Flujo de E/S en terminal:** Presenta mensajes y captura la entrada del usuario mediante las llamadas al sistema `sys_read` y `sys_write`.
 - ✅ **Escaneo de cadenas:** Recorre el buffer de entrada byte a byte usando la instrucción de procesador `lodsb`.
@@ -110,12 +110,12 @@ ld -m elf_i386 src/Calculator.o -o src/Calculator
 
 Para comprender a fondo la arquitectura y el funcionamiento del código a bajo nivel, consulta las guías dedicadas en la carpeta `docs/`:
 
-1. [**Guía de Fundamentos de Ensamblador x86**](file:///home/jr_g/Develop/Assembler-Calculator/docs/assembly-guide.md):
+1. [**Guía de Fundamentos de Ensamblador x86**](docs/assembly-guide.md):
    - Explicación de registros (`EAX`, `EBX`, `ECX`, `EDX`, `ESI`, `EDI`, etc.).
    - Secciones de memoria (`.data`, `.text`, Stack).
    - Tabla de interrupciones y llamadas al sistema Linux (`int 0x80`).
    - Diferencias de sintaxis Intel vs AT&T y análisis detallado de instrucciones.
-2. [**Guía de Toolchain y Troubleshooting**](file:///home/jr_g/Develop/Assembler-Calculator/docs/troubleshooting-and-toolchain.md):
+2. [**Guía de Toolchain y Troubleshooting**](docs/troubleshooting-and-toolchain.md):
    - Instalación paso a paso en múltiples distribuciones Linux.
    - Resolución de errores de emulación (`elf_i386`) y bibliotecas de 32 bits en sistemas modernos x86_64.
    - Uso de Dev Containers.
@@ -124,4 +124,4 @@ Para comprender a fondo la arquitectura y el funcionamiento del código a bajo n
 
 ## 📜 Licencia
 
-Este proyecto está distribuido bajo la licencia **MIT**. Para más detalles, consulta el archivo [LICENSE](file:///home/jr_g/Develop/Assembler-Calculator/LICENSE).
+Este proyecto está distribuido bajo la licencia **MIT**. Para más detalles, consulta el archivo [LICENSE](LICENSE).

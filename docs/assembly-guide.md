@@ -50,7 +50,7 @@ Los registros de 32 bits pueden subdividirse para operar con datos de 16 bits o 
 └────────────────────────────┴─────────────┴──────────────┘
 ```
 
-*En [Calculator.asm](file:///home/jr_g/Develop/Assembler-Calculator/src/Calculator.asm), se usa con frecuencia `AL` (los 8 bits menos significativos de `EAX`) para inspeccionar caracteres ASCII individuales leídos desde el teclado.*
+*En [Calculator.asm](../src/Calculator.asm), se usa con frecuencia `AL` (los 8 bits menos significativos de `EAX`) para inspeccionar caracteres ASCII individuales leídos desde el teclado.*
 
 ### 2.2 Registros de Índice y Punteros
 
